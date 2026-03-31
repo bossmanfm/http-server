@@ -1,0 +1,16 @@
+{
+  "name": "http-server",
+  "version": "1.0.0",
+  "description": "Simple HTTP static server",
+  "main": "src/server.js",
+  "bin": { "serve": "./src/cli.js" },
+  "scripts": { "start": "node src/cli.js" },
+  "keywords": ["http", "server", "static", "cli"],
+  "author": "bossmanfm",
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^4.1.2",
+    "commander": "^11.0.0",
+    "express": "^4.18.0"
+  }
+}
